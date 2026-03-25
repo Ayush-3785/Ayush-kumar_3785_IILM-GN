@@ -1,0 +1,32 @@
+SENT [svc-A critical] DB connection failure on primary
+
+--- Results (first 20 shown) ---
+01: allowed=True reason=allowed sent=True
+02: allowed=False reason=suppressed: dedupe window sent=False
+03: allowed=False reason=suppressed: dedupe window sent=False
+04: allowed=False reason=suppressed: dedupe window sent=False
+05: allowed=False reason=suppressed: dedupe window sent=False
+06: allowed=False reason=suppressed: dedupe window sent=False
+07: allowed=False reason=suppressed: dedupe window sent=False
+08: allowed=False reason=suppressed: dedupe window sent=False
+09: allowed=False reason=suppressed: dedupe window sent=False
+10: allowed=False reason=suppressed: dedupe window sent=False
+11: allowed=False reason=suppressed: dedupe window sent=False
+12: allowed=False reason=suppressed: dedupe window sent=False
+13: allowed=False reason=suppressed: dedupe window sent=False
+14: allowed=False reason=suppressed: dedupe window sent=False
+15: allowed=False reason=suppressed: dedupe window sent=False
+16: allowed=False reason=suppressed: dedupe window sent=False
+17: allowed=False reason=suppressed: dedupe window sent=False
+18: allowed=False reason=suppressed: dedupe window sent=False
+19: allowed=False reason=suppressed: dedupe window sent=False
+20: allowed=False reason=suppressed: dedupe window sent=False
+
+State snapshot:
+{'backoff_entries': {},
+ 'buckets': {('svc-A', 'silver'): (14.0, 1759419406.7376506)},
+ 'dedupe_entries': 1,
+ 'recent_counts': {('svc-A', 'silver'): 1}}
+
+
+** Process exited - Return Code: 0 **
